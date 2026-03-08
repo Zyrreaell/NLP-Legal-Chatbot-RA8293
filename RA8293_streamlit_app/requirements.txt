@@ -1,0 +1,10 @@
+streamlit
+pandas
+numpy
+nltk
+sentence-transformers
+cohere
+litellm
+rank-bm25
+faiss-cpu
+requests
